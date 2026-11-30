@@ -1,0 +1,27 @@
+{
+ "name": "مستر مصطفى شلبي — كينج البرمجة",
+ "short_name": "كينج البرمجة",
+ "description": "مراجعة البرمجة والذكاء الاصطناعي لثانية باكالوريا",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "lang": "ar",
+ "dir": "rtl",
+ "theme_color": "#0a0709",
+ "background_color": "#0a0709",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
